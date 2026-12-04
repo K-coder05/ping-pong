@@ -24,3 +24,5 @@
 - Detected: 20 / 20
 - False triggers: 0 in 60 s (0.0 per minute)
 - Values: SWING_ON 5.2, SWING_OFF 0.5, cooldown 700 ms, SWING_MIN_RISE 0.5, One Euro minCutoff 1.0 Hz / beta 10
+
+## Trial 3
